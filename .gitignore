@@ -1,0 +1,15 @@
+# Лог-файлы
+*.log
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Настройки PyCharm
+.idea/
+
+# Виртуальные окружения
+venv/
+env/
